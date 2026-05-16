@@ -1,4 +1,4 @@
 # AI-demo
 This is my first Git repository
 <br>
-Author - Riaz Ahmed
+Author - Riaz Ahmed(Code)
